@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🔭 正在 猫耳FM 搞前端
+🔭 互联网开发转型传统行业技术管理中…曾在B站猫耳FM搞前端、在线教育行业摸爬滚打过。
 
 🌱 最近在读
   - 《The Story of Mini》：MINI 汽车的发展史
