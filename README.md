@@ -18,6 +18,7 @@ Here are some ideas to get you started:
 🔭 互联网开发转型传统行业技术管理中…曾在B站猫耳FM搞前端、在线教育行业摸爬滚打过。
 
 🌱 最近在读
+  - 《置身事内》：理解中国政府在市场中发挥的作用，以及政策产生的背景和影响
   - 《The Story of Mini》：MINI 汽车的发展史
   - 《Levi's 501XX 牛仔裤的诞生》、《洋风和魂》：Levi's 品牌以及牛仔裤的发展史、美式服装是如何在日本兴起的
     
@@ -28,7 +29,7 @@ Here are some ideas to get you started:
 
 🧐 欢迎交流
   - [openscrm/api-server](https://github.com/openscrm/api-server): 我基于 OpenSCRM 的 [msg-server](https://github.com/openscrm/msg-server) 做了全新的 CLI 实现，感谢 [@GargantuaX](https://github.com/GargantuaX) 的指导。
-  - [JudgeServer](https://github.com/helsonxiao/JudgeServer), [HOJ](https://github.com/HimitZH/HOJ): 由于在编程教育行业做过几年全栈开发，我对 [青岛大学 OJ](https://github.com/QingdaoU/OnlineJudge) 和 HOJ 的系统设计相当熟悉，也贡献过一些代码。
+  - [JudgeServer](https://github.com/helsonxiao/JudgeServer), [HOJ](https://github.com/HimitZH/HOJ): 由于在编程教育行业做过几年全栈开发，我对 [青岛大学 OJ](https://github.com/QingdaoU/OnlineJudge) 和 HOJ 的系统设计相当熟悉，也贡献过一些代码。实现过 solidity 智能合约 gas 消耗量评测的分支版本。
   - [fscrawler](https://github.com/dadoonet/fscrawler): I’ve added FTP support to this excellent project and I’m still watching it. If you encounter any issues, please let me know. Thanks for [@dadoonet(David Pilato)](http://github.com/dadoonet)'s help to me!
 
 📫 helsonxiao@gmail.com
