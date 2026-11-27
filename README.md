@@ -1,21 +1,6 @@
 ### Hi there 👋
 
-<!--
-**helsonxiao/helsonxiao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-🔭 互联网开发转型传统行业技术管理中…曾在B站猫耳FM搞前端、在线教育行业摸爬滚打过。
+🔭 目前在无锡做集团数字化及AI转型工作，主要业务涉及园区资产、招商运营、招采合同等内容。之前在音频直播行业（猫耳FM）、教育行业（上交伯禹、九章算法）待过。
 
 🌱 最近在读
   - 《置身事内》：理解中国政府在市场中发挥的作用，以及政策产生的背景和影响
@@ -25,11 +10,12 @@ Here are some ideas to get you started:
     顺带一提，我的 MINI CLUBMAN 改装内饰后融入了牛仔铆钉的元素~
   - 《告别失控》、《人月神话》：研究如何交付
 
-<!-- 👯 I'm looking for `ant-design` component developers. [This project](https://github.com/boyuai/antd-country-phone-input) needs you! -->
+🧐 折腾过的开源项目
+- [fscrawler](https://github.com/dadoonet/fscrawler)：给这个项目加了 FTP 支持，用来服务传统行业的全文搜索场景，已经合进 2.7 版本。遇到问题欢迎找我。谢谢 [@dadoonet](https://github.com/dadoonet)(David Pilato) 的 review。
+- [QingdaoU/Judger](https://github.com/QingdaoU/Judger)：碰过沙箱的权限白名单那一段（C / seccomp）。[JudgeServer](https://github.com/helsonxiao/JudgeServer) 和 [HOJ](https://github.com/HimitZH/HOJ) 也贡献过一些代码，毕竟在编程教育行业待过几年，对这套东西相对熟，该项目支撑了包含伯禹在内的多家教育公司；为创业团队实现过 solidity 智能合约 gas 消耗量评测系统及插件 [eth-gas-reporter](https://github.com/SmartContractOJ/eth-gas-reporter)；基于 egg-js 和 [egg-bus](https://github.com/mywei1989/egg-bus) 完全重写过一个评测机服务，支撑了一家规模较大的 toB 教育产品公司。
+- [openscrm/api-server](https://github.com/openscrm/api-server)：基于 OpenSCRM 的 [msg-server](https://github.com/openscrm/msg-server) 和 [WeWorkFinanceSDK](https://github.com/NICEXAI/WeWorkFinanceSDK) 做了全新的 CLI 实现，感谢 [@GargantuaX](https://github.com/GargantuaX) 的指导。
 
-🧐 欢迎交流
-  - [openscrm/api-server](https://github.com/openscrm/api-server): 我基于 OpenSCRM 的 [msg-server](https://github.com/openscrm/msg-server) 做了全新的 CLI 实现，感谢 [@GargantuaX](https://github.com/GargantuaX) 的指导。
-  - [JudgeServer](https://github.com/helsonxiao/JudgeServer), [HOJ](https://github.com/HimitZH/HOJ): 由于在编程教育行业做过几年全栈开发，我对 [青岛大学 OJ](https://github.com/QingdaoU/OnlineJudge) 和 HOJ 的系统设计相当熟悉，也贡献过一些代码。实现过 solidity 智能合约 gas 消耗量评测的分支版本。
-  - [fscrawler](https://github.com/dadoonet/fscrawler): I’ve added FTP support to this excellent project and I’m still watching it. If you encounter any issues, please let me know. Thanks for [@dadoonet(David Pilato)](http://github.com/dadoonet)'s help to me!
+🔨 自己瞎折腾的
+- [get-a-job](https://github.com/helsonxiao/get-a-job)：坑位图鉴，一个用 agentic workflow 抓岗位、做匹配的个人 AI 猎头。
 
 📫 helsonxiao@gmail.com
